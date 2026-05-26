@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperponnect",
+        "uuid": 3249704,
+        "checksum": "5bkt"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
